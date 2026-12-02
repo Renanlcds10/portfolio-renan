@@ -158,3 +158,16 @@
   .header-actions .button-small{padding-inline:5px;font-size:8px}
 }
 @media(max-width:600px){.language-toggle{width:37px;height:37px}.about-facts>div{padding:11px 12px}.project-problem{min-height:0}}
+
+/* Portrait phones: keep the hero content near the top and reduce the empty lead-in. */
+@media(max-width:600px) and (orientation:portrait){
+  .hero{min-height:0;align-items:center;padding-top:72px}
+  .hero-art img{object-position:68% 42%;opacity:.64}
+  .hero-shade{background:linear-gradient(90deg,rgba(9,9,11,.98) 0%,rgba(9,9,11,.88) 62%,rgba(9,9,11,.68) 100%),linear-gradient(0deg,var(--bg) 0%,rgba(9,9,11,.12) 45%,rgba(9,9,11,.58) 100%)}
+  .hero-content{padding-top:38px;padding-bottom:32px}
+  .availability{margin-bottom:16px}
+  .hero h1{margin-bottom:12px}
+  .tech-line{margin:7px 0 14px}
+  .hero-description{line-height:1.62;margin-bottom:18px}
+  .scroll-cue{margin-top:20px}
+}
