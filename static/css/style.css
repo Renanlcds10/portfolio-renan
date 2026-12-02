@@ -115,4 +115,42 @@
 .email-contact{display:inline-flex;align-items:center;gap:9px;color:#d4d4db;font-size:14px;overflow-wrap:anywhere}
 .email-contact svg{width:17px;height:17px;flex:0 0 auto;color:var(--red)}
 .email-contact:hover{color:#fff}
+
+/* Mobile refinements: keep the header readable and give the hero artwork a deliberate crop. */
+@media(max-width:820px){
+  .header-inner{gap:6px}
+  .brand{flex:0 0 auto;gap:7px;font-size:18px}
+  .brand-mark{width:22px;height:22px;flex-basis:22px}
+  .menu-toggle{width:32px;flex:0 0 32px}
+  .header-actions{flex:0 0 auto;gap:4px}
+  .language-toggle{width:34px;height:36px;flex-basis:34px}
+  .header-actions .button-small{flex:0 0 auto;min-width:0;gap:5px;padding-inline:9px;font-size:10px;line-height:1;white-space:nowrap}
+}
+@media(max-width:600px){
+  .hero-art img{object-position:77% 45%;opacity:.78;filter:saturate(1.08) contrast(1.04)}
+  .hero-shade{background:linear-gradient(90deg,rgba(9,9,11,.98) 0%,rgba(9,9,11,.86) 54%,rgba(9,9,11,.48) 100%),linear-gradient(0deg,var(--bg) 0%,rgba(9,9,11,.28) 34%,rgba(9,9,11,.42) 100%)}
+  .hero h1{font-size:clamp(47px,14.2vw,56px);letter-spacing:-3.8px;white-space:nowrap}
+  .section{padding-top:64px;padding-bottom:56px}
+  .section-alt{padding-top:58px;padding-bottom:58px}
+}
+@media(max-width:360px){
+  .brand{gap:5px;font-size:16px}
+  .brand-mark{width:20px;height:20px;flex-basis:20px}
+  .menu-toggle{width:28px;flex-basis:28px}
+  .header-actions{gap:3px}
+  .language-toggle{width:32px;height:34px;flex-basis:32px}
+  .header-actions .button-small{gap:4px;padding-inline:6px;font-size:9px}
+  .header-actions .button-small svg{width:14px}
+  .hero h1{font-size:clamp(43px,15vw,48px);letter-spacing:-3px}
+  .hero-buttons .button{width:100%}
+}
+@media(max-width:320px){
+  .header-inner{gap:2px}
+  .brand{gap:4px;font-size:15px}
+  .brand-mark{width:18px;height:18px;flex-basis:18px}
+  .menu-toggle{width:24px;flex-basis:24px}
+  .header-actions{gap:2px}
+  .language-toggle{width:28px;height:32px;flex-basis:28px;font-size:10px}
+  .header-actions .button-small{padding-inline:5px;font-size:8px}
+}
 @media(max-width:600px){.language-toggle{width:37px;height:37px}.about-facts>div{padding:11px 12px}.project-problem{min-height:0}}
