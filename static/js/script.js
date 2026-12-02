@@ -134,7 +134,7 @@ if (languageToggle) {
     'a.skip-link': 'aria-skip',
     '.nav-link:nth-child(1)': 'nav-home', '.nav-link:nth-child(2)': 'nav-about', '.nav-link:nth-child(3)': 'nav-projects',
     '.nav-link:nth-child(4)': 'nav-skills', '.nav-link:nth-child(5)': 'nav-experience', '.nav-link:nth-child(6)': 'nav-contact',
-    '.header-actions .button-small': 'talk-button', '.hero .eyebrow': 'hero-eyebrow',
+    '.hero .eyebrow': 'hero-eyebrow',
     '.specialty-card:nth-child(1) h3': 'specialty-ai-title', '.specialty-card:nth-child(1) p': 'specialty-ai-copy',
     '.specialty-card:nth-child(2) h3': 'specialty-automation-title', '.specialty-card:nth-child(2) p': 'specialty-automation-copy',
     '.specialty-card:nth-child(3) h3': 'specialty-dev-title', '.specialty-card:nth-child(3) p': 'specialty-dev-copy',
@@ -238,6 +238,8 @@ if (languageToggle) {
     });
     const menuToggle = document.querySelector('.menu-toggle');
     if (menuToggle) menuToggle.setAttribute('aria-label', menuToggle.getAttribute('aria-expanded') === 'true' ? (currentLanguage === 'en' ? 'Close menu' : 'Fechar menu') : (currentLanguage === 'en' ? 'Open menu' : 'Abrir menu'));
+    const talkButton = document.querySelector('.header-actions .button-small');
+    if (talkButton) talkButton.setAttribute('aria-label', currentLanguage === 'en' ? 'Chat on WhatsApp' : 'Conversar pelo WhatsApp');
     languageToggle.textContent = currentLanguage === 'en' ? 'PT' : 'EN';
     languageToggle.setAttribute('aria-label', currentLanguage === 'en' ? 'Switch to Portuguese' : 'Switch to English');
   });

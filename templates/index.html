@@ -36,14 +36,14 @@
 </head>
 <body data-base-path="">
   <a class="skip-link" href="#main">Pular para o conteúdo</a>
-  <header class="site-header" id="top">
+  <header class="site-header">
     <div class="header-inner container">
       <a class="brand" href="#inicio" aria-label="Renan Luiz, início"><span class="brand-mark"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle cx="16" cy="16" r="13.5" fill="#09090b" stroke="#f32636" stroke-width="1.8"/><circle cx="16" cy="16" r="9.5" fill="none" stroke="#8e1823" stroke-width="1.2"/><circle cx="16" cy="16" r="5.7" fill="#09090b" stroke="#f32636" stroke-width="1.5"/><circle cx="16" cy="16" r="2.4" fill="#f32636"/><path d="M16 2.8v3.3M16 25.9v3.3M2.8 16h3.3m19.8 0h3.3M6.67 6.67l2.33 2.33m14 14 2.33 2.33m0-18.66L23.33 9m-14 14L7 25.33" stroke="#f32636" stroke-width="1.2" stroke-linecap="round"/></svg></span><span>Renan Luiz</span></a>
       <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
       <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
         <a class="nav-link active" href="#inicio" aria-current="page">Início</a><a class="nav-link" href="#sobre">Sobre</a><a class="nav-link" href="#projetos">Projetos</a><a class="nav-link" href="#habilidades">Habilidades</a><a class="nav-link" href="#experiencia">Experiência</a><a class="nav-link" href="#contato">Contato</a>
       </nav>
-      <div class="header-actions"><button class="language-toggle" id="language-toggle" type="button" aria-label="Switch to English">EN</button><a class="button button-primary button-small" href="https://wa.me/5521997287659?s=p" target="_blank" rel="noopener noreferrer"><i data-lucide="send"></i> Vamos conversar</a></div>
+      <div class="header-actions"><button class="language-toggle" id="language-toggle" type="button" aria-label="Switch to English">EN</button><a class="button button-primary button-small" href="https://wa.me/5521997287659?s=p" target="_blank" rel="noopener noreferrer" aria-label="Conversar pelo WhatsApp"><i data-lucide="send"></i><span class="header-cta-label" data-i18n="talk-button">Vamos conversar</span></a></div>
     </div>
   </header>
   <main id="main">
@@ -97,7 +97,7 @@
       <div class="contact-message-card reveal"><h3>Prefere uma conversa direta?</h3><p>Me chame no WhatsApp para escrever e enviar sua mensagem por lá.</p><a class="button button-primary" href="https://wa.me/5521997287659?s=p" target="_blank" rel="noopener noreferrer"><i data-lucide="message-circle"></i> Vamos conversar pelo WhatsApp <i data-lucide="arrow-up-right"></i></a></div>
     </div></section>
   </main>
-  <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="#inicio" aria-label="Renan Luiz, voltar ao início"><span class="brand-mark"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle cx="16" cy="16" r="13.5" fill="#09090b" stroke="#f32636" stroke-width="1.8"/><circle cx="16" cy="16" r="9.5" fill="none" stroke="#8e1823" stroke-width="1.2"/><circle cx="16" cy="16" r="5.7" fill="#09090b" stroke="#f32636" stroke-width="1.5"/><circle cx="16" cy="16" r="2.4" fill="#f32636"/><path d="M16 2.8v3.3M16 25.9v3.3M2.8 16h3.3m19.8 0h3.3M6.67 6.67l2.33 2.33m14 14 2.33 2.33m0-18.66L23.33 9m-14 14L7 25.33" stroke="#f32636" stroke-width="1.2" stroke-linecap="round"/></svg></span><span>Renan Luiz</span></a><p>Projetos e trajetória profissional. <span>© <span id="year"></span> Renan Luiz</span></p><a href="#top" class="back-top">Voltar ao topo ↑</a></div></footer>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="#inicio" aria-label="Renan Luiz, voltar ao início"><span class="brand-mark"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle cx="16" cy="16" r="13.5" fill="#09090b" stroke="#f32636" stroke-width="1.8"/><circle cx="16" cy="16" r="9.5" fill="none" stroke="#8e1823" stroke-width="1.2"/><circle cx="16" cy="16" r="5.7" fill="#09090b" stroke="#f32636" stroke-width="1.5"/><circle cx="16" cy="16" r="2.4" fill="#f32636"/><path d="M16 2.8v3.3M16 25.9v3.3M2.8 16h3.3m19.8 0h3.3M6.67 6.67l2.33 2.33m14 14 2.33 2.33m0-18.66L23.33 9m-14 14L7 25.33" stroke="#f32636" stroke-width="1.2" stroke-linecap="round"/></svg></span><span>Renan Luiz</span></a><p>Projetos e trajetória profissional. <span>© <span id="year"></span> Renan Luiz</span></p><a href="#inicio" class="back-top">Voltar ao topo ↑</a></div></footer>
   <script src="{{ url_for('static', filename='js/lucide-0.469.0.min.js') }}" defer></script>
   <script src="{{ url_for('static', filename='js/script.js') }}" defer></script>
 </body>
