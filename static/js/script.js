@@ -120,7 +120,7 @@ const translations = {
     'skill-support-windows': 'Windows', 'skill-support-linux': 'Linux', 'skill-support-helpdesk': 'Technical support',
     'skill-support-monitoring': 'Monitoring', 'skill-support-maintenance': 'Equipment maintenance', 'skill-support-inventory': 'IT inventory',
     'skill-ai-api': 'AI API integration', 'skill-ai-agents': 'Intelligent agents', 'skill-ai-dev': 'Using AI in development',
-    'skill-cloud-render': 'Render · portfolio and demo', 'tag-automation': 'Automation', 'tag-oop': 'Object-oriented programming',
+    'skill-cloud-render': 'Render', 'skill-cloud-oracle': 'Oracle', 'tag-automation': 'Automation', 'tag-oop': 'Object-oriented programming',
     'course-git': 'Git and GitHub', 'course-ai': 'Artificial Intelligence', 'course-apis': 'AI APIs', 'course-logic': 'Programming Logic and Algorithms'
   }
 };
@@ -163,7 +163,7 @@ if (languageToggle) {
     '.skill-panel:nth-child(3) .skill-tags span:nth-child(3)': 'skill-support-helpdesk', '.skill-panel:nth-child(3) .skill-tags span:nth-child(4)': 'skill-support-monitoring',
     '.skill-panel:nth-child(3) .skill-tags span:nth-child(5)': 'skill-support-maintenance', '.skill-panel:nth-child(3) .skill-tags span:nth-child(6)': 'skill-support-inventory',
     '.skill-panel:nth-child(4) .skill-tags span:nth-child(1)': 'skill-ai-api', '.skill-panel:nth-child(4) .skill-tags span:nth-child(2)': 'skill-ai-agents',
-    '.skill-panel:nth-child(4) .skill-tags span:nth-child(3)': 'skill-ai-dev', '.skill-panel:nth-child(5) .skill-tags span:nth-child(2)': 'skill-cloud-render',
+    '.skill-panel:nth-child(4) .skill-tags span:nth-child(3)': 'skill-ai-dev', '.skill-panel:nth-child(5) .skill-tags span:nth-child(2)': 'skill-cloud-render', '.skill-panel:nth-child(5) .skill-tags span:nth-child(3)': 'skill-cloud-oracle',
     '.course-tags span:nth-child(1)': 'course-git', '.course-tags span:nth-child(2)': 'course-ai', '.course-tags span:nth-child(3)': 'course-apis', '.course-tags span:nth-child(4)': 'course-logic',
     '#experiencia .eyebrow': 'journey-eyebrow', '#experiencia h2': 'journey-title', '#experiencia .section-lead': 'journey-lead',
     '.timeline-item:nth-child(1) .timeline-meta span:first-child': 'education-meta', '.timeline-item:nth-child(1) .timeline-meta span:last-child': 'education-period', '.timeline-item:nth-child(1) h3': 'degree-title', '.timeline-item:nth-child(1) .timeline-place': 'degree-place', '.timeline-item:nth-child(1) > p:last-child': 'degree-copy',
